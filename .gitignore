@@ -1,0 +1,7 @@
+# Your own login - never commit
+config.json
+# Pulled data and reports contain your children's names and grades
+*.xlsx
+*_report.html
+*_dashboard.html
+__pycache__/
