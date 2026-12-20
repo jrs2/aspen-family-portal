@@ -1,0 +1,14 @@
+{
+  "name": "aspen-family-portal",
+  "description": "A Claude skill that pulls kids' grades and test scores from a Follett Aspen parent portal into an easy-to-read report.",
+  "owner": {
+    "name": "jrs2"
+  },
+  "plugins": [
+    {
+      "name": "aspen-family-portal",
+      "source": "./",
+      "description": "Pull your kids' Aspen grades and test scores and build an easy-to-read family report."
+    }
+  ]
+}

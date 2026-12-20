@@ -1,0 +1,8 @@
+{
+  "name": "aspen-family-portal",
+  "description": "Pull your kids' courses, grades by term and Georgia Milestones / MAP test scores from a Follett Aspen parent portal, and build an easy-to-read family report.",
+  "version": "1.0.0",
+  "author": { "name": "jrs2" },
+  "repository": "https://github.com/jrs2/aspen-family-portal",
+  "license": "Apache-2.0"
+}

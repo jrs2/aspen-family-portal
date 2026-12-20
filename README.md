@@ -8,11 +8,30 @@ It uses **your own parent-portal login**. Nothing personal is stored in this rep
 your login goes in a local `config.json` that git ignores, and the pulled spreadsheets and
 reports are ignored too.
 
-## Use it with Claude
+## Add it to Claude
 
-Add `skills/aspen-family-portal` as a skill, then ask Claude something like
-"check my kids' Aspen grades". Claude asks for your district, username and password the
-first time.
+**Claude Code:** run this in Claude Code (one step on Claude Code 2.1.275 or later):
+
+```
+/plugin install aspen-family-portal --marketplace jrs2/aspen-family-portal
+```
+
+On older versions, run these two instead:
+
+```
+/plugin marketplace add jrs2/aspen-family-portal
+/plugin install aspen-family-portal@aspen-family-portal
+```
+
+**Claude app or website:** download [`dist/aspen-family-portal-skill.zip`](dist/aspen-family-portal-skill.zip),
+then in Claude go to **Settings → Capabilities → Skills → Upload skill** and choose the zip.
+A regular claude.ai chat can't reach your school's Aspen site, so run it from Claude Code
+or the Claude Desktop app.
+
+Then ask Claude: **"Check my kids' Aspen grades."** The first time, it asks for your
+district code (the part before `.myfollett.com` in your Aspen address, for example
+`ga-yourdistrict`) and your Aspen parent username and password. Your login stays on your
+own computer and is never uploaded.
 
 In Claude Code cloud sessions, the environment must be allowed to reach your district's
 host (for example `ga-yourdistrict.myfollett.com`). Claude will ask you to approve that.
