@@ -70,6 +70,12 @@ an automatic "What to know" list (drops of 5+ points, grades below a B, MAP belo
 50th percentile), one table per student (previous term, latest term, change, lowest
 first) and test scores in plain words. Prefer it over the older `_dashboard.html`.
 
+## iPhone widget data
+
+`python scripts/widget_data.py family.xlsx --out data.json` turns the same spreadsheet into
+the small `data.json` that a "Family Grades" iPhone widget reads: each student's latest-term
+average, last term's average, class grades for both terms and MAP percentiles.
+
 ## Presenting results
 
 - Show the `build_report.py` page (publish it as a private artifact if that tool is
